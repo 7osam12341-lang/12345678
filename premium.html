@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProLk ai - Premium</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="premium-page">
+    <div id="welcomeSplash" class="splash premium-splash">
+        <div class="splash-inner">
+            <div class="splash-icon">&#9733;</div>
+            <div class="splash-logo">ProLk<span>ai</span></div>
+            <div class="splash-line"></div>
+            <p class="splash-tag">Premium intelligence, elevated</p>
+        </div>
+    </div>
+
+    <div id="app">
+        <aside id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo"><span class="premium-badge">&#9733;</span> ProLk<span>ai</span></div>
+                <button id="newChatBtn" title="New chat">+</button>
+            </div>
+            <div id="chatList"></div>
+            <div class="sidebar-footer">
+                <div class="sidebar-user">
+                    <span class="user-name" id="userNameDisplay"></span>
+                    <span class="user-plan premium-tag">PREMIUM</span>
+                </div>
+                <button id="logoutBtn" title="Logout">&#10140;</button>
+            </div>
+        </aside>
+
+        <main id="main">
+            <header id="topbar">
+                <span class="premium-brand">ProLk <span>ai</span> <span class="premium-badge-header">&#9733; PREMIUM</span></span>
+                <button id="toggleSidebar" title="Toggle sidebar">&#9776;</button>
+            </header>
+
+            <div id="messages"></div>
+
+            <div id="inputArea">
+                <div id="promptWrapper">
+                    <textarea id="promptInput" rows="1" placeholder="Message ProLk ai..."></textarea>
+                    <button id="sendBtn" title="Send">&#9654;</button>
+                </div>
+                <p class="disclaimer">ProLk ai can make mistakes. Verify important info.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

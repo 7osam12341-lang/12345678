@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProLk ai - Premium</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="subscribe-page">
+    <div class="subscribe-container">
+        <div class="subscribe-card">
+            <div class="subscribe-badge">&#9733; PREMIUM</div>
+            <h1>Upgrade to <span>ProLk ai</span> Premium</h1>
+            <ul class="subscribe-features">
+                <li>&#10003; Access to top-tier models</li>
+                <li>&#10003; Exclusive gold theme</li>
+                <li>&#10003; Priority support</li>
+                <li>&#10003; Unlimited conversations</li>
+            </ul>
+
+            <form id="subscribeForm" autocomplete="off">
+                <label>Enter your invitation code</label>
+                <div class="input-group">
+                    <input type="text" id="inviteInput" placeholder="szx-prolk-X" spellcheck="false" />
+                    <button type="submit">Activate</button>
+                </div>
+                <p id="subscribeError" class="auth-error hidden"></p>
+            </form>
+
+            <div class="subscribe-footer">
+                <a href="chat.html" class="back-link">&#8592; Back to free chat</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="usedModal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Code Already Used</h2>
+            <p>This invitation code has already been claimed.</p>
+            <button id="usedOk">OK</button>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
